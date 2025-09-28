@@ -1,8 +1,6 @@
-# bhutils - A JavaScript Utility Library
-
-`bhutils` is a comprehensive, lightweight JavaScript utility library for web development. It streamlines common tasks, from DOM manipulation and data handling to asynchronous operations. Built as a Universal Module Definition (UMD) module, it's versatile for use in various environments.
-
 ## Getting Started
+
+![](https://i.imgur.com/bGs8uXT.gif)
 
 You can use this script in a few ways:
 
@@ -93,6 +91,3 @@ import * as bhutils from './billy-herrington-utils.umd.js';
 | **`isMob()`** | A simple utility to check if the user agent indicates a mobile device. | `if (bhutils.isMob()) { /* ... */ }` |
 | **`MOBILE_UA`** | A constant string containing a common mobile user agent. Used by `fetchWith` for mobile-specific requests. | `console.log(bhutils.MOBILE_UA);` |
 | **`DataFilter`** | An internal class used by `DataManager` to apply filtering rules. You won't typically instantiate this directly. | (Internal use) |
-
-
-![](https://i.imgur.com/bGs8uXT.gif)
