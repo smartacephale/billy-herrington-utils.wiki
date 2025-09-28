@@ -94,3 +94,5 @@ import * as bhutils from './billy-herrington-utils.umd.js';
 | **`MOBILE_UA`** | A constant string containing a common mobile user agent. Used by `fetchWith` for mobile-specific requests. | `console.log(bhutils.MOBILE_UA);` |
 | **`DataFilter`** | An internal class used by `DataManager` to apply filtering rules. You won't typically instantiate this directly. | (Internal use) |
 
+
+![](https://i.imgur.com/bGs8uXT.gif)
